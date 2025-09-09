@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Image Gallery</title>
+  <link rel="stylesheet" href="gallery.css">
+</head>
+<body>
+  <div class="album-wrapper">
+
+    <div class="gallery-container">
+      <h1>Image Gallery</h1>
+      <div class="gallery-header-bg">
+        <div class="filters">
+          <button class="filter-btn active" data-category="all">All</button>
+          <button class="filter-btn" data-category="nature">Nature</button>
+          <button class="filter-btn" data-category="city">City</button>
+          <button class="filter-btn" data-category="animals">Animals</button>
+        </div>
+        <hr>
+      </div>
+      <div class="gallery" id="gallery">
+      </div>
+      <div class="nav-btns">
+        <button id="prevBtn">Prev</button>
+        <button id="nextBtn">Next</button>
+      </div>
+    </div>
+    <div id="lightbox" class="lightbox">
+      <span class="close">&times;</span>
+      <img class="lightbox-content" id="lightbox-img">
+      <div class="caption" id="caption"></div>
+    </div>
+
+  </div> 
+
+  <script src="gallery.js"></script>
+</body>
+</html>
